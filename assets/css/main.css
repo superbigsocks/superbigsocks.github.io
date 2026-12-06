@@ -17,6 +17,7 @@ body, html {
 }
 
 a {
+    position: relative;
     color: black;
     font-weight: 400;
     z-index: 4;
@@ -24,7 +25,6 @@ a {
 
 .header-text {
     font-size: xx-large; 
-    font-weight: bold;
     font-family: 'Liter', sans-serif;
     text-align: left;
     padding-top: 4%; 
@@ -42,12 +42,21 @@ a {
 }
 
 .body-text {
-    font-size: x-large;
+    font-size: large;
     font-family: 'Liter', sans-serif;
     font-weight: 500;
     text-align: left;
+    color: #777;
     padding-left: 3%; 
-    padding-bottom: 30%; 
+    padding-bottom: .1%;
+}
+
+.body-text a {
+    color: inherit;
+}
+
+.body-text:last-child {
+    padding-bottom: 30%;
 }
 
 .footer-text {

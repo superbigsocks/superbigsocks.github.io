@@ -22,6 +22,6 @@ document.addEventListener('DOMContentLoaded', (event) => {
         noButton.style.visibility = 'hidden'; 
         text1.textContent = 'Congratulations!';
         text2.textContent = 'There was only 1 right answer.. and you found it! :)'; 
-        image.src = 'assets/images/valentines-i-love-you.gif';
+        image.src = '../assets/images/valentines-i-love-you.gif';
     });
 });
